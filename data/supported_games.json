@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T04:55:03.491951+00:00",
-  "totalGames": 227,
+  "updatedAt": "2026-12-05T12:50:04.028013+00:00",
+  "totalGames": 228,
   "discordExecutableGames": 137,
   "games": [
     {
@@ -2061,6 +2061,17 @@
         "riftapart.exe"
       ],
       "addedAt": "2026-09-01"
+    },
+    {
+      "title": "Rayman Origins: Enhanced Edition",
+      "normalized": "raymanoriginsenhancededition",
+      "adaptiveTriggers": false,
+      "hapticFeedback": true,
+      "profile": "standard",
+      "steamAppId": 0,
+      "steamAppIdVerified": false,
+      "iconUrl": "",
+      "addedAt": "2026-12-05"
     },
     {
       "title": "Ready or Not",
